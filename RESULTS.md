@@ -21,10 +21,10 @@ as published; this section replaces them. Full write-up: preprint, https://doi.o
    attempts is due to competition.
 2. **AF-01 and AF-02 as preregistered and sealed.** Both were sealed before their confirmatory data
    were opened, but the design is partly retrospective. The question came after I had seen a Dune
-   export of 591 consecutive blocks from June, and I chose the race estimator and the non-probe
-   population after running the same contrast on AF-01's confirmatory weeks (+0.05 to +0.07). The
-   48 weeks of AF-02 are an out-of-sample replication of a known direction, not a discovery; the
-   out-of-sample test is AF-04.
+   export of 591 consecutive blocks (39872527-39873117, about 20 minutes on 2025-12-24; I saw the
+   export in June 2026), and I chose the race estimator and the non-probe population after running
+   the same contrast on AF-01's confirmatory weeks (+0.05 to +0.07). The 48 weeks of AF-02 are an
+   out-of-sample replication of a known direction, not a discovery; the out-of-sample test is AF-04.
 3. **AF-04, "users who are not bots raise the rate more than swaps by other bots" (+0.2224 against
    +0.1357).** I did not test that difference, so the data do not support saying "more". Read the two
    numbers as separate estimates.
