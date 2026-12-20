@@ -36,7 +36,7 @@ the same kind of quantity; the study gives no replacement for the 90%. See the E
 ## What this does not measure
 
 Counting attempts per bot and block tells you how often *one* bot repeats itself. Version 0.1.0
-labeled dense groups "HF Contention", and a ~90% figure from it was quoted on the Flashblocks forum
+labeled dense groups "HF Contention", and a ~90% figure from it was quoted on the Flashbots forum
 thread that started this work. The label was wrong. The v0.1.0 `REPORT.md` is gone from the tree
 (git history keeps it), and [RESULTS.md](RESULTS.md) replaces it.
 
